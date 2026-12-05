@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+.tsupgrader/
+data/profile.json
+data/match-sessions.json
+data/memory.json
+npm-debug.log*
